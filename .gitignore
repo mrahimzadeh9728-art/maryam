@@ -1,0 +1,27 @@
+# وابستگی‌ها و ابزارهای محلی (نباید در پکیج نهایی باشند)
+node_modules/
+vendor/
+.npm/
+
+# محیط و کانفیگ محلی
+.env
+config/database.php
+config/app.php
+
+# ذخیره‌سازی و لاگ‌ها
+storage/logs/
+storage/cache/
+storage/backups/
+storage/uploads/
+storage/sessions/
+*.log
+
+# فایل قفل نصب‌کننده و خروجی‌های موقت
+install.lock
+*.tmp
+
+# سیستم‌عامل و ویرایشگر
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
