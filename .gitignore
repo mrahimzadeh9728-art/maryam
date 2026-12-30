@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.backup
+.env.production
+
+# Dependencies (در مخزن ردیابی نمی‌شوند؛ در پکیج ZIP نهایی قرار می‌گیرند)
+/vendor
+/node_modules
+
+# Build
+/public/build
+/public/hot
+/public/storage
+
+# Storage
+/storage/*.key
+/storage/app/backups/*
+/storage/app/uploads/*
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*.log
+!/storage/app/backups/.gitkeep
+!/storage/app/uploads/.gitkeep
+!/storage/logs/.gitkeep
+
+# Installer lock
+/storage/install.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+*.swp
+
+# Tests cache
+.phpunit.cache
